@@ -11,16 +11,15 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/img/icon.png">
     <link rel="apple-touch-icon" sizes="192x192" href="/img/icon-192.png">
     <link rel="manifest" href="/site.webmanifest">
-    <link rel="stylesheet" href="/css/modern.css?v=20260830">
+    <link rel="stylesheet" href="/css/modern.css?v=20261212-3">
   </head>
   <body>
     <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
     <header class="site-header">
-      <a class="brand" href="/pt/">Rodrigo Martins</a>
-      <nav class="nav" aria-label="Idiomas">
-        <a href="/pt/">Português</a>
-        <a class="language-link" href="/eng/" hreflang="en">English</a>
-      </nav>
+      <div class="wrap">
+        <a class="brand" href="/pt/"><img src="/img/favicon.svg" alt="" width="36" height="36">Rodrigo Martins</a>
+        <a class="language-link" href="/eng/" hreflang="en" lang="en">English</a>
+      </div>
     </header>
     <main id="main-content" class="not-found" tabindex="-1">
       <p class="eyebrow">Erro 404 · Error 404</p>
@@ -30,7 +29,7 @@
         <a class="button primary" href="/pt/">Página inicial</a>
         <a class="button secondary" href="/pt/#publicacoes">Publicações</a>
       </div>
-      <section class="not-found-english" aria-labelledby="not-found-en">
+      <section class="not-found-english" lang="en" aria-labelledby="not-found-en">
         <h2 id="not-found-en">Page not found</h2>
         <p>The address may have changed or may no longer exist.</p>
         <div class="actions">
@@ -39,7 +38,7 @@
         </div>
       </section>
     </main>
-    <footer class="site-footer">
+    <footer class="wrap site-footer">
       <p>© 2026 Rodrigo Martins.</p>
       <a href="/pt/">rodrigomartins.org</a>
     </footer>

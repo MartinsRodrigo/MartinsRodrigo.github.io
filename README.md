@@ -8,7 +8,7 @@ Personal academic website of Rodrigo Martins.
 
 The site is published with GitHub Pages and presents my research agenda, publications, methods, and academic profiles.
 
-Shared metadata and support files are generated from `site.config.json`. After changing titles, descriptions, language pairs, or URLs, run:
+Shared metadata and support files come from `site.config.json`. Both publication lists and the bibliographic information on the individual pages come from `publications.json`. After editing either file, run:
 
 ```powershell
 py -3 scripts/maintain_site.py --write

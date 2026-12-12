@@ -12,6 +12,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+from publications import update_publications, work_pages
+
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT / "site.config.json"
@@ -188,14 +190,11 @@ def render_head(site: dict, person: dict, page: dict) -> str:
         lines.append('    <script type="application/ld+json">')
         lines.extend(f"    {line}" for line in structured.splitlines())
         lines.append("    </script>")
-    lines.extend(
-        [
-            '    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">',
-            '    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">',
-            f'    <link rel="stylesheet" href="/css/modern.css?v={esc(site["css_version"])}">',
-            "  </head>",
-        ]
-    )
+    version = esc(site["css_version"])
+    lines.append(f'    <link rel="stylesheet" href="/css/modern.css?v={version}">')
+    if not page.get("target"):
+        lines.append(f'    <script src="/js/site.js?v={version}" defer></script>')
+    lines.append("  </head>")
     return "\n".join(lines)
 
 
@@ -206,15 +205,6 @@ def replace_head(document: str, head: str) -> str:
     return updated
 
 
-def wrap_group(document: str, class_name: str, tag: str) -> str:
-    pattern = rf'(?s)<div class="{re.escape(class_name)}"([^>]*)>(.*?)</div>'
-
-    def replacement(match: re.Match[str]) -> str:
-        return f'<{tag} class="{class_name}"{match.group(1)}>{match.group(2)}</{tag}>'
-
-    return re.sub(pattern, replacement, document, count=1)
-
-
 def apply_accessibility(document: str, page: dict) -> str:
     language = page["lang"]
     skip_text = "Pular para o conteúdo" if language == "pt-BR" else "Skip to content"
@@ -223,20 +213,6 @@ def apply_accessibility(document: str, page: dict) -> str:
     document = re.sub(r"<main(?![^>]*\bid=)([^>]*)>", r'<main id="main-content"\1>', document, count=1)
     document = re.sub(r"<main(?![^>]*\btabindex=)([^>]*)>", r'<main tabindex="-1"\1>', document, count=1)
 
-    if page["file"] in {"pt/index.html", "eng/index.html"}:
-        hero_pattern = r'(?s)<div class="hero-meta"([^>]*)>(.*?)</div>'
-
-        def hero_replacement(match: re.Match[str]) -> str:
-            items = match.group(2).replace("<span>", "<li>").replace("</span>", "</li>")
-            return f'<ul class="hero-meta"{match.group(1)}>{items}</ul>'
-
-        document = re.sub(hero_pattern, hero_replacement, document, count=1)
-        document = wrap_group(document, "profile-links", "nav")
-        document = wrap_group(document, "social-links", "nav")
-        document = document.replace('<section class="content-grid">', '<div class="content-grid">', 1)
-        document = document.replace('<article class="section-block">', '<div class="section-block">', 1)
-        document = document.replace("</article>\n\n        <aside class=\"facts\">", "</div>\n\n        <aside class=\"facts\">", 1)
-        document = document.replace("</aside>\n      </section>\n\n      <section class=\"band\"", "</aside>\n      </div>\n\n      <section class=\"band\"", 1)
     return document
 
 
@@ -315,11 +291,10 @@ def render_404(site: dict) -> str:
   <body>
     <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
     <header class="site-header">
-      <a class="brand" href="/pt/">Rodrigo Martins</a>
-      <nav class="nav" aria-label="Idiomas">
-        <a href="/pt/">Português</a>
-        <a class="language-link" href="/eng/" hreflang="en">English</a>
-      </nav>
+      <div class="wrap">
+        <a class="brand" href="/pt/"><img src="/img/favicon.svg" alt="" width="36" height="36">Rodrigo Martins</a>
+        <a class="language-link" href="/eng/" hreflang="en" lang="en">English</a>
+      </div>
     </header>
     <main id="main-content" class="not-found" tabindex="-1">
       <p class="eyebrow">Erro 404 · Error 404</p>
@@ -329,7 +304,7 @@ def render_404(site: dict) -> str:
         <a class="button primary" href="/pt/">Página inicial</a>
         <a class="button secondary" href="/pt/#publicacoes">Publicações</a>
       </div>
-      <section class="not-found-english" aria-labelledby="not-found-en">
+      <section class="not-found-english" lang="en" aria-labelledby="not-found-en">
         <h2 id="not-found-en">Page not found</h2>
         <p>The address may have changed or may no longer exist.</p>
         <div class="actions">
@@ -338,7 +313,7 @@ def render_404(site: dict) -> str:
         </div>
       </section>
     </main>
-    <footer class="site-footer">
+    <footer class="wrap site-footer">
       <p>© 2026 Rodrigo Martins.</p>
       <a href="/pt/">rodrigomartins.org</a>
     </footer>
@@ -376,6 +351,7 @@ def render_redirect(site: dict, redirect: dict) -> str:
 
 def generated_files(config: dict) -> dict[Path, str]:
     site, person, pages = config["site"], config["person"], config["pages"]
+    works = work_pages(ROOT, pages)
     outputs: dict[Path, str] = {
         ROOT / site["google_site_verification_file"]: (
             f'google-site-verification: {site["google_site_verification_file"]}\n'
@@ -391,6 +367,7 @@ def generated_files(config: dict) -> dict[Path, str]:
         path = ROOT / page["file"]
         current = path.read_text(encoding="utf-8")
         updated = replace_head(current, render_head(site, person, page))
+        updated = update_publications(updated, page, pages, works)
         outputs[path] = apply_accessibility(updated, page)
     for redirect in config["redirects"]:
         outputs[ROOT / redirect["file"]] = render_redirect(site, redirect)

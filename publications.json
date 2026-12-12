@@ -1,0 +1,143 @@
+[
+  {
+    "url": "/pt/publicacoes/litigancia-poder-publico/",
+    "type": "book",
+    "year": 2026,
+    "title": "Litigância contra o Poder Público: Relatório Final - Fase II",
+    "language": "pt-BR",
+    "authors": "Rogério Bastos Arantes, Gabriela Fischer Armani, Daniel Bogéa, Catarina Chaves Costa, Ana Elena Fierro, Manoel Gehrke, Lucas Herzog, Rodrigo Martins, Thiago M. Q. Moreira, Julio Ríos e Tailma Santana Venceslau",
+    "source": "Conselho Nacional de Justiça",
+    "isbn": "978-65-5972-239-6",
+    "links": {
+      "book_pdf": "https://www.cnj.jus.br/wp-content/uploads/2026/07/relatorio-litigancia-contra-pp-1.pdf"
+    },
+    "summary": {
+      "pt-BR": "Relatório de pesquisa sobre o volume, os padrões e os mecanismos da litigância contra entes públicos no Brasil. Com dados do DataJud, entrevistas e comparação com cinco países, o livro mostra que o fenômeno varia conforme o tema, a esfera federativa e o desenho institucional, e propõe uma agenda de reformas que preserve o acesso à Justiça.",
+      "en": "A research report on the scale, patterns and mechanisms of litigation against public entities in Brazil. Drawing on DataJud records, interviews and a comparison with five countries, the book shows that the phenomenon varies by subject, level of government and institutional design, and proposes a reform agenda that preserves access to justice."
+    }
+  },
+  {
+    "url": "/pt/publicacoes/electoral-justice/",
+    "type": "chapter",
+    "year": 2025,
+    "title": "Electoral Justice and Dispute Resolution",
+    "language": "en",
+    "authors": "Gabriela Tarouco e Rodrigo Martins",
+    "source": "The Oxford Handbook of Electoral Integrity. Oxford University Press, pp. 657–676",
+    "doi": "10.1093/oxfordhb/9780197777497.013.0033",
+    "links": {
+      "chapter": "https://academic.oup.com/edited-volume/60845/chapter-abstract/537018872?redirectedFrom=fulltext"
+    },
+    "summary": {
+      "pt-BR": "Capítulo sobre justiça eleitoral e resolução de disputas como dimensões centrais da governança eleitoral e da integridade das eleições. O texto discute como diferentes arranjos institucionais processam conflitos eleitorais, julgam contestações e produzem incentivos para partidos, candidatos, tribunais e organismos eleitorais.",
+      "en": "A chapter on electoral justice and dispute resolution as central dimensions of electoral governance and electoral integrity. It discusses how different institutional arrangements process electoral conflicts, adjudicate claims and shape incentives for parties, candidates, courts and electoral management bodies."
+    }
+  },
+  {
+    "url": "/pt/publicacoes/incidentes-teses-juridicas/",
+    "type": "book",
+    "year": 2024,
+    "title": "Impactos dos Incidentes de Fixação de Teses Jurídicas na Duração Razoável do Processo: IRDR, IAC e Recursos de Revista Repetitivos",
+    "language": "pt-BR",
+    "authors": "Rogério Bastos Arantes, Gabriela Fischer Armani, Daniel Bogéa, Rodrigo Martins e Tailma Santana Venceslau",
+    "source": "Coleção EJUD1 Pesquisa. Escola Judicial do TRT da 1ª Região e Editora Dialética",
+    "isbn": "978-65-270-2169-8",
+    "links": {
+      "book_pdf": "https://portal.trt3.jus.br/escola/download/miolo-impactos.pdf"
+    },
+    "summary": {
+      "pt-BR": "Diagnóstico empírico dos efeitos de IRDR, IAC e recursos de revista repetitivos sobre a duração dos processos no TRT1. O estudo combina dados processuais, documentos, entrevistas e survey para examinar o uso dos incidentes, o sobrestamento de casos, a aplicação de teses e possibilidades de aperfeiçoamento institucional.",
+      "en": "An empirical diagnosis of how IRDR, IAC and repetitive labor appeals affect case duration at TRT1. The study combines case data, documents, interviews and a survey to examine the use of these mechanisms, stays of proceedings, application of legal theses and opportunities for institutional improvement."
+    }
+  },
+  {
+    "url": "/pt/publicacoes/career-paths-stf/",
+    "type": "article",
+    "year": 2022,
+    "title": "Does the Before Influence the After? Career Paths, Nominations, and Votes of the STF Justices",
+    "language": "en",
+    "authors": "Rogério Arantes e Rodrigo Martins",
+    "source": "Brazilian Political Science Review, 16(3), e0005",
+    "doi": "10.1590/1981-3821202200030004",
+    "links": {
+      "article_pdf": "https://brazilianpoliticalsciencereview.org/wp-content/uploads/articles_xml/1981-3821-bpsr-16-3-e0005/1981-3821-bpsr-16-3-e0005.x45669.pdf",
+      "data": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/N69VJP",
+      "note": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/UCSENB"
+    },
+    "summary": {
+      "pt-BR": "O artigo testa se trajetórias profissionais dos ministros do STF influenciaram seus votos no julgamento da Ação Penal 470, conhecida como Mensalão. A partir de uma tipologia de carreiras, o estudo relaciona experiência jurídica, formas de ascensão profissional e vínculos prévios dos ministros ao padrão de condenações e absolvições.",
+      "en": "The article tests whether the professional trajectories of Brazilian Federal Supreme Court (STF) justices influenced their votes in the Ação Penal 470 trial, known as Mensalão. Using a typology of careers, it relates legal expertise, patterns of professional advancement and previous institutional ties to votes to convict or acquit."
+    }
+  },
+  {
+    "url": "/pt/publicacoes/unga-sponsorship/",
+    "type": "article",
+    "year": 2022,
+    "title": "Estimating Ideal Points from UN General Assembly Sponsorship Data",
+    "language": "en",
+    "authors": "Rafael Mesquita, Rodrigo Martins e Pedro Seabra",
+    "source": "International Interactions, 48(6), 1233–1252",
+    "doi": "10.1080/03050629.2022.2115038",
+    "links": {
+      "journal": "https://www.tandfonline.com/doi/full/10.1080/03050629.2022.2115038",
+      "open": "https://repositorio.iscte-iul.pt/handle/10071/27753",
+      "data": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/E6I2AX"
+    },
+    "summary": {
+      "pt-BR": "Nota de pesquisa que estima pontos ideais a partir de dados de autoria e coautoria de propostas na Assembleia Geral da ONU. O argumento é que o patrocínio de resoluções captura preferências antes do voto formal e permite observar uma dimensão associada à disposição dos Estados em relação ao multilateralismo.",
+      "en": "A research note that estimates ideal points from United Nations General Assembly sponsorship data. It argues that sponsorship and co-sponsorship capture preferences before the formal vote and reveal a dimension associated with states' orientation toward multilateralism."
+    }
+  },
+  {
+    "url": "/pt/publicacoes/pontos-ideais/",
+    "type": "article",
+    "year": 2021,
+    "title": "Mapeando comportamentos com estimação de pontos ideais",
+    "language": "pt-BR",
+    "authors": "Rodrigo Martins",
+    "source": "Revista Política Hoje, 30(1), 339–394",
+    "doi": "10.51359/1808-8708.2021.246525",
+    "links": {
+      "journal": "https://periodicos.ufpe.br/revistas/politicahoje/article/view/246525",
+      "article_pdf": "https://periodicos.ufpe.br/revistas/politicahoje/article/download/246525/41691"
+    },
+    "summary": {
+      "pt-BR": "Apresenta de forma didática a estimação de pontos ideais e ilustra sua aplicação com dados da atuação parlamentar da Câmara dos Deputados em 2019. O texto conecta teoria espacial do voto, mensuração de preferências e interpretação substantiva de mapas ideológicos.",
+      "en": "A didactic introduction to ideal point estimation, illustrated with roll-call voting data from the Brazilian Chamber of Deputies in 2019. The article connects spatial voting theory, preference measurement and substantive interpretation of ideological maps."
+    }
+  },
+  {
+    "url": "/pt/publicacoes/tese-stf/",
+    "type": "dissertation",
+    "year": 2018,
+    "title": "Pontos de Divergência: Supremo Tribunal Federal e comportamento judicial",
+    "language": "pt-BR",
+    "authors": "Rodrigo Martins",
+    "source": "Tese de doutorado em Ciência Política. Universidade de São Paulo",
+    "doi": "10.11606/T.8.2019.tde-06022019-131330",
+    "links": {
+      "dissertation_pdf": "https://teses.usp.br/teses/disponiveis/8/8131/tde-06022019-131330/publico/2018_RodrigoMartins_VOrig.pdf"
+    },
+    "summary": {
+      "pt-BR": "Estudo sobre o comportamento individual dos ministros do Supremo Tribunal Federal em ações de controle de constitucionalidade decididas de forma colegiada. A tese usa estimação de pontos ideais para mapear divergências entre ministros e avaliar o peso da indicação presidencial, das trajetórias profissionais e de outras características na formação de agrupamentos no Tribunal.",
+      "en": "A study of the individual behavior of Brazilian Federal Supreme Court (STF) justices in constitutional review cases decided by the collegiate court. The dissertation uses ideal point estimation to map disagreements among justices and assess the role of presidential nomination, professional trajectories and other characteristics in the formation of alignments on the Court."
+    }
+  },
+  {
+    "url": "/pt/publicacoes/mestrado-constituinte/",
+    "type": "thesis",
+    "year": 2013,
+    "title": "O Processo Decisório na Assembleia Nacional Constituinte 1987-88: a Escolha do Sistema de Governo",
+    "language": "pt-BR",
+    "authors": "Rodrigo Martins",
+    "source": "Dissertação de mestrado em Ciência Política. Universidade de São Paulo",
+    "doi": "10.11606/D.8.2013.tde-11042014-101746",
+    "links": {
+      "thesis_pdf": "https://teses.usp.br/teses/disponiveis/8/8131/tde-11042014-101746/publico/2013_RodrigoMartins.pdf"
+    },
+    "summary": {
+      "pt-BR": "Análise do processo decisório em torno da escolha do sistema de governo durante a Assembleia Nacional Constituinte de 1987-88. A dissertação reconstrói atores, preferências, propostas e estratégias que explicam por que o presidencialismo foi mantido em um contexto no qual o parlamentarismo aparecia como alternativa relevante.",
+      "en": "An analysis of the decision-making process around the choice of the system of government during Brazil's 1987-88 National Constituent Assembly. The thesis reconstructs actors, preferences, proposals and strategies that explain why presidentialism was preserved in a context in which parliamentary government was a relevant alternative."
+    }
+  }
+]

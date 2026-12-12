@@ -11,7 +11,7 @@
     "home_social_image": "/img/og-rodrigo-martins.png",
     "home_social_width": 1200,
     "home_social_height": 630,
-    "css_version": "20260830",
+    "css_version": "20261212-3",
     "google_site_verification_file": "google518391893a94a742.html"
   },
   "person": {
@@ -34,7 +34,11 @@
         "alternate_name": "USP"
       },
       {
-        "name": "INCT-Participa"
+        "name": "Universidade Federal de Pernambuco",
+        "alternate_name": "UFPE"
+      },
+      {
+        "name": "INCT Participa"
       },
       {
         "name": "Judiciário e Democracia",
@@ -45,20 +49,32 @@
       "pt-BR": [
         "Ciência Política",
         "Instituições políticas",
+        "Comportamento político",
+        "Relações entre os poderes",
+        "Comportamento judicial",
         "Judiciário",
         "Supremo Tribunal Federal",
         "Justiça eleitoral",
         "Métodos quantitativos",
-        "Estimação de pontos ideais"
+        "Estimação de pontos ideais",
+        "Comportamento legislativo",
+        "Governança eleitoral",
+        "Participação política"
       ],
       "en": [
         "Political science",
         "Political institutions",
+        "Political behavior",
+        "Relations between branches of government",
+        "Judicial behavior",
         "Courts",
         "Brazilian Federal Supreme Court",
         "Electoral justice",
         "Quantitative methods",
-        "Ideal point estimation"
+        "Ideal point estimation",
+        "Legislative behavior",
+        "Electoral governance",
+        "Political participation"
       ]
     }
   },
@@ -71,8 +87,8 @@
       "alternate": "/eng/",
       "default_url": "/pt/",
       "title": "Rodrigo Martins",
-      "description": "Rodrigo Martins da Silva é cientista político e pesquisador na USP e no INCT-Participa. Estuda Judiciário, STF, justiça eleitoral e métodos quantitativos.",
-      "social_description": "Pesquisa em instituições políticas, Judiciário e metodologia quantitativa.",
+      "description": "Rodrigo Martins da Silva é cientista político, pesquisador na USP e no INCT Participa e professor colaborador na UFPE. Estuda instituições e comportamento político.",
+      "social_description": "Pesquisas de Rodrigo Martins sobre instituições, comportamento político e decisões coletivas.",
       "og_type": "profile",
       "image": "home",
       "twitter_card": "summary_large_image",
@@ -85,8 +101,8 @@
       "alternate": "/eng/",
       "default_url": "/pt/",
       "title": "Rodrigo Martins | Cientista Político",
-      "description": "Rodrigo Martins da Silva é cientista político e pesquisador na USP e no INCT-Participa. Estuda Judiciário, STF, justiça eleitoral e métodos quantitativos.",
-      "social_description": "Pesquisa em instituições políticas, Judiciário, metodologia quantitativa e estimação de pontos ideais.",
+      "description": "Rodrigo Martins da Silva é cientista político, pesquisador na USP e no INCT Participa e professor colaborador na UFPE. Estuda instituições e comportamento político.",
+      "social_description": "Pesquisas de Rodrigo Martins sobre instituições, comportamento político e decisões coletivas.",
       "og_type": "profile",
       "image": "home",
       "twitter_card": "summary_large_image",
@@ -99,8 +115,8 @@
       "alternate": "/pt/",
       "default_url": "/pt/",
       "title": "Rodrigo Martins | Political Scientist",
-      "description": "Rodrigo Martins da Silva is a political scientist at USP and INCT-Participa, studying courts, the STF, electoral justice and quantitative methods.",
-      "social_description": "Research on political institutions, courts, quantitative methods and ideal point estimation.",
+      "description": "Rodrigo Martins da Silva is a political scientist, a researcher at USP and INCT Participa, and a lecturer at UFPE. He studies institutions and political behavior.",
+      "social_description": "Rodrigo Martins’s research on institutions, political behavior, and collective decisions.",
       "og_type": "profile",
       "image": "home",
       "twitter_card": "summary_large_image",
@@ -196,7 +212,7 @@
       "url": "/pt/publicacoes/career-paths-stf/",
       "alternate": "/eng/publications/career-paths-stf/",
       "default_url": "/pt/publicacoes/career-paths-stf/",
-      "title": "Does the Before Influence the After? | Rodrigo Martins",
+      "title": "Does the Before Influence the After? Career Paths, Nominations, and Votes of the STF Justices | Rodrigo Martins",
       "description": "Sumário executivo do artigo sobre trajetórias profissionais e votos de ministros do STF.",
       "social_description": "Sumário executivo do artigo sobre trajetórias profissionais e votos de ministros do STF.",
       "og_type": "article",
@@ -210,7 +226,7 @@
       "url": "/eng/publications/career-paths-stf/",
       "alternate": "/pt/publicacoes/career-paths-stf/",
       "default_url": "/pt/publicacoes/career-paths-stf/",
-      "title": "Does the Before Influence the After? | Rodrigo Martins",
+      "title": "Does the Before Influence the After? Career Paths, Nominations, and Votes of the STF Justices | Rodrigo Martins",
       "description": "Executive summary of the article on career paths and votes of STF justices.",
       "social_description": "Executive summary of the article on career paths and votes of STF justices.",
       "og_type": "article",

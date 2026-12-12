@@ -9,10 +9,13 @@ Technical notes for maintaining `rodrigomartins.org`.
 - `pt/publicacoes/`: Portuguese publication summaries.
 - `eng/publications/`: English publication summaries.
 - `css/modern.css`: shared site styles.
+- `js/site.js`: optional publication filters, collapsible summaries and clipboard actions. Reading links and citations remain available without JavaScript.
 - `img/rodrigo-martins-current.jpg`: profile photo used on the homepages and publication previews.
 - `img/og-rodrigo-martins.png`: 1200 × 630 social preview for the homepages.
 - `img/favicon.svg`, `img/icon.png`, `img/icon-192.png`, `img/icon-512.png`: visual identity assets.
 - `site.config.json`: source of truth for shared metadata, language pairs, sitemap, and search indexes.
+- `publications.json`: selected works in display order, with shared identifiers, resources and bilingual summaries.
+- `scripts/publications.py`: renders the bibliographic sections of the two homepages and their publication pages.
 - `scripts/maintain_site.py`: idempotent generator and validator for managed site files.
 
 Legacy folders from the previous Hugo/Academic version are still present to preserve older URLs while the rebuilt site is stabilized.
@@ -52,7 +55,9 @@ The domain registrar/DNS provider should point the apex domain to GitHub Pages A
 
 ## Routine maintenance
 
-The page body remains the authoritative source for visible content. Use `site.config.json` only for shared metadata and generated support files.
+Edit the profile, biography, teaching, research and contact text directly in both homepages. Edit the full summaries and fact sheets in the corresponding individual publication pages. Content between the HTML comments `<!-- bibliography -->` and `<!-- /bibliography -->` is generated and will be replaced on the next build.
+
+For a new work, add both page records and reciprocal alternate URLs in `site.config.json`, create both HTML pages using an existing pair as a template and add one entry to `publications.json`. Use the Portuguese URL as its key. Include the original title and language, year, type, authors, venue, DOI or ISBN, links and both summaries. Resource keys and their localized labels are in `scripts/publications.py`. A `data` link automatically includes the work in the “Com dados” filter. For CSS or JavaScript changes, bump `site.css_version` in `site.config.json`.
 
 After editing a managed page or its metadata, run from the repository root:
 
