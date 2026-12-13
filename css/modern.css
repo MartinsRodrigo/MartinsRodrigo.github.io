@@ -233,8 +233,10 @@ a[target="_blank"]::after { content: " ↗" / ""; font-weight: 400; }
 .course-list h4 { border-top: 2px solid var(--blue); padding-top: 15px; font-size: 1.12rem; }
 .course-list h5 { color: var(--rust); font-size: .79rem; text-transform: uppercase; letter-spacing: .06em; margin: 18px 0 4px; }
 .course-list ul { list-style: none; padding: 0; }
-.course-list li { line-height: 1.43; border-top: 1px solid var(--rule); padding-block: 9px; }
+.course-list li { display: flex; gap: 14px; justify-content: space-between; align-items: baseline; line-height: 1.43; border-top: 1px solid var(--rule); padding-block: 9px; }
+.course-list .terms { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .88rem; white-space: nowrap; }
 @media (max-width: 760px) { .teaching .split { row-gap: 19px; } }
+@media (max-width: 480px) { .course-list li { flex-direction: column; gap: 2px; } }
 .research, .contact { border-top: 1px solid var(--rule); }
 .research h2 { margin-bottom: 28px; }
 .research .split + h2 { margin-top: 47px; }
