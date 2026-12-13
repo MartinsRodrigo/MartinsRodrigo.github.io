@@ -223,7 +223,11 @@ a[target="_blank"]::after { content: " ↗" / ""; font-weight: 400; }
 }
 .education span { color: var(--rust); font-weight: 600; }
 .education p { margin-top: 4px; font-size: .94rem; color: var(--muted); }
-.teaching { grid-column: 1 / -1; border-top: 1px solid var(--rule); padding-top: 22px; }
+.teaching { grid-column: 1 / -1; border-top: 1px solid var(--rule); padding-top: 22px; scroll-margin-top: 12px; }
+.teaching h4 { font: 600 1.04rem/1.35 "Segoe UI", system-ui, sans-serif; color: var(--navy); margin: 0; }
+.teaching-body { margin-top: 19px; }
+.teaching-body p { margin-top: 8px; line-height: 1.58; }
+@media (max-width: 760px) { .teaching .split { row-gap: 19px; } }
 .research, .contact { border-top: 1px solid var(--rule); }
 .research h2 { margin-bottom: 28px; }
 .research .split + h2 { margin-top: 47px; }
